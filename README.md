@@ -1,16 +1,67 @@
-## Hi there 👋
+Hi, I'm Altaf Ahammad 👋
 
-<!--
-**Altafahammad-01/Altafahammad-01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Engineering Student
 
-Here are some ideas to get you started:
+I'm a final-year Computer Science Engineering student at SSIT Tumkur, graduating in 2027.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in software development, backend engineering and practical applications of AI. I enjoy building projects, solving problems and continuously improving my technical skills.
+
+---
+
+🛠️ Technical Skills
+
+Programming Languages
+
+- C
+- Python
+- JavaScript
+- SQL
+
+Frameworks & Technologies
+
+- Django
+- Node.js
+
+Databases
+- SQLite
+
+Tools & Platforms
+
+- Git & GitHub
+- Linux
+
+---
+
+🚀 Projects
+
+1. Macromind AI – Packet Food Analyzer
+
+An AI-powered application involving OCR and machine learning to analyze packaged food ingredients and provide analysis of harmful additives
+
+2. Student Management System
+
+A Django-based student management application developed with tutorial guidance.
+
+3. StructBuddy
+
+An AI-assisted project developed for easy understanding of data structures concept through visualization 
+
+---
+
+📚 Currently Learning
+
+- Data Structures and Algorithms
+- Backend Development
+- Database Management
+- Software Engineering Fundamentals
+
+---
+
+🤝 Connect With Me
+
+- LinkedIn: "Altaf Ahammad" (https://www.linkedin.com/in/altaf-ahammad-069364419/)
+- GitHub: "Altafahammad-01" (https://github.com/Altafahammad-01)
+
+---
+
+Learning continuously. Building practical solutions. Growing as a software professional.
